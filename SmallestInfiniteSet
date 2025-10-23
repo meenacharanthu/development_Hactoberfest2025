@@ -1,0 +1,23 @@
+class SmallestInfiniteSet {
+public:
+    vector <int>v;
+    SmallestInfiniteSet() {
+        v.resize(1001,1); //take vector of 1001 size with 1
+    }
+    
+    int popSmallest() {
+        int i;
+        for (i=1;i<1001;i++){
+            if (v[i]==1){
+                v[i]=0;
+                return i;
+            }
+        }
+        return -1;
+    }
+    
+    void addBack(int num) {
+        v[num]=1;
+    }
+};
+
